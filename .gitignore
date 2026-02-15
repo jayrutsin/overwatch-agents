@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.DS_Store
+overwatch-dispatch/node_modules/
+overwatch-dispatch/reports/*.pdf
+overwatch-dispatch/.env
+*.log
